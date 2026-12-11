@@ -129,11 +129,14 @@ BIBLES = [
 # packs/ to the data-only branch below, and build_catalog.py lists them in
 # catalog.js with their "url" and "size" so the app can download them.
 
-PACK_BRANCH = "orthodox-bible-texts"
-PACK_BASE = ("https://raw.githubusercontent.com/squirelworks/LanguageStudentDesk/"
-             + PACK_BRANCH + "/")
-PACK_URL = PACK_BASE + "bibles/"
-COMMENTARY_PACK_URL = PACK_BASE + "commentary/"
+# Fallback copy of the packs: the squirrelgo-orthodox-bible-texts data repo, laid out as
+# bibles/<id>.js and commentary/<id>.js and served by raw.githubusercontent.com (with CORS).
+# The catalog only records a relative "url" (bibles/<id>.js or commentary/<id>.js), which
+# marks the entry as downloadable; the app finds the real address through the
+# orthodox-bible-packs release and falls back to PACK_TEXTS_BASE + the relative url.
+PACK_TEXTS_BASE = "https://raw.githubusercontent.com/squirrelgo-institute/squirrelgo-orthodox-bible-texts/main/"
+PACK_URL = "bibles/"
+COMMENTARY_PACK_URL = "commentary/"
 
 SM_SOURCE = "https://github.com/scrollmapper/bible_databases (formats/json/%s.json, from the CrossWire SWORD module)"
 

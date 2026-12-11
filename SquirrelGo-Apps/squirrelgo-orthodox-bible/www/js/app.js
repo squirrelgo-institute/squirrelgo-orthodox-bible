@@ -150,13 +150,23 @@
       (await packTx("readonly", (st) => st.getAllKeys())).forEach((k) => INSTALLED.add(k));
     } catch {}
   }
-  // Try the packs release first; a desktop browser can't read release assets
-  // (no cross-origin headers), so it falls back to the data branch.
+  // Try the packs release first, then the same file in the
+  // squirrelgo-orthodox-bible-texts repo. A catalog "url" is only a relative
+  // marker (bibles/<id>.js or commentary/<id>.js); an older absolute raw branch
+  // url maps to the same path there, and any other absolute url is used as it is.
+  const fallbackUrl = (c) => {
+    const u = c.url || "";
+    if (!u) return "";
+    const m = u.match(/(?:^|\/)((?:bibles|commentary)\/[^/]+)$/);
+    if (m && (!/^https?:\/\//.test(u) || u.includes("raw.githubusercontent.com/"))) return TEXTS_BASE + m[1];
+    if (/^https?:\/\//.test(u)) return u;
+    return TEXTS_BASE + u;
+  };
   async function downloadPack(kind, c) {
     if (!releaseChecked) await checkTextPacks().catch(() => {});
     const marker = kind === "bible" ? "SGO_BIBLES.push(" : "SGO_COMMENTARY.push(";
     let error = new Error("No download address");
-    for (const url of [...new Set([c.releaseUrl, c.url].filter(Boolean))]) {
+    for (const url of [...new Set([c.releaseUrl, fallbackUrl(c)].filter(Boolean))]) {
       try {
         const res = await fetch(url);
         if (!res.ok) throw new Error(`Download failed (${res.status})`);
@@ -186,12 +196,13 @@
   // (the list of packs) and the packs themselves. The GitHub API allows
   // cross-origin reads, so any build can find that release; only finding
   // it needs a network. The content list also falls back to the
-  // orthodox-bible-texts branch.
-  const REPO = "squirelworks/LanguageStudentDesk";
+  // squirrelgo-orthodox-bible-texts repo.
+  const REPO = "squirrelgo-institute/squirrelgo-orthodox-bible";
   const PACKS_RELEASE_TAG = "orthodox-bible-packs";
   const RELEASE_API = `https://api.github.com/repos/${REPO}/releases/tags/${PACKS_RELEASE_TAG}`;
   const CONTENT_FILE = "orthodox-bible-content.json";
-  const BRANCH_CONTENT = `https://raw.githubusercontent.com/${REPO}/orthodox-bible-texts/${CONTENT_FILE}`;
+  const TEXTS_BASE = "https://raw.githubusercontent.com/squirrelgo-institute/squirrelgo-orthodox-bible-texts/main/";
+  const BRANCH_CONTENT = `${TEXTS_BASE}${CONTENT_FILE}`;
   let releaseChecked = false;
 
   // Add the release's packs to the catalog: new texts are appended, and texts

@@ -25,7 +25,7 @@ from sources_ru import AZBYKA_BOOKS
 
 OUT = os.path.join(CACHE, "azbyka")
 SITE = "https://azbyka.ru"
-UA = "SquirrelGoOrthodoxBible/1.0 (+https://github.com/squirelworks/LanguageStudentDesk; offline study Bible)"
+UA = "SquirrelGoOrthodoxBible/1.0 (+https://github.com/squirrelgo-institute/LanguageStudentDesk; offline study Bible)"
 DELAY = 1.0  # seconds between requests
 
 

@@ -36,13 +36,13 @@ take most of its size), so the app downloads them on request. They are listed
 as `PACKS` in `sources.py`. `build_bibles.py --packs` writes them to
 `packs/bibles/<id>.js` (not committed; same format as `www/data/bibles/`) and
 records them in `packs.json`, which `build_catalog.py` merges into
-`catalog.js` with two extra fields: `url` and `size` (bytes). The
-**SquirrelGo Orthodox Bible text packs** workflow builds them and force-pushes
-`packs/` as a single commit to the data-only branch `orthodox-bible-texts`, so
-the url is
-`https://raw.githubusercontent.com/squirelworks/LanguageStudentDesk/orthodox-bible-texts/bibles/<id>.js`.
-raw.githubusercontent.com allows cross-origin reads (a GitHub release asset
-does not), and the app parses the file as JSON rather than running it.
+`catalog.js` with two extra fields: `url` and `size` (bytes). `url`
+is only a relative marker (`bibles/<id>.js`); the app finds the download
+address through the packs release below. The
+texts themselves are kept in the
+`squirrelgo-institute/squirrelgo-orthodox-bible-texts` repo, so the fallback url is
+`https://raw.githubusercontent.com/squirrelgo-institute/squirrelgo-orthodox-bible-texts/main/bibles/<id>.js`.
+The app parses the file as JSON rather than running it.
 
 **From the dedicated packs release.** The **SquirrelGo Orthodox Bible
 release packs** workflow attaches the packs to a dedicated GitHub release
@@ -52,12 +52,12 @@ tagged `orthodox-bible-packs` (not to each SquirrelGo app release):
 `build_content_index.py` writes that list from `packs.json` and
 `commentary_packs.json`. When the reader taps **Check for new texts** or
 **Download**, the app asks the GitHub API for that release
-(`api.github.com/repos/squirelworks/LanguageStudentDesk/releases/tags/orthodox-bible-packs`,
+(`api.github.com/repos/squirrelgo-institute/squirrelgo-orthodox-bible/releases/tags/orthodox-bible-packs`,
 which allows cross-origin reads), reads its content list, adds any pack it
 didn't know about to Translations & settings, and downloads from the
 release. The Android app reads release assets directly; a desktop browser
 can't (no cross-origin headers on release downloads), so there it falls back
-to the same file on the `orthodox-bible-texts` branch. Once downloaded, a
+to the same file in the `squirrelgo-orthodox-bible-texts` repo. Once downloaded, a
 pack lives in IndexedDB and the app stays offline.
 
 <!-- packs table: regenerate from sources.PACKS and packs.json -->
@@ -315,8 +315,8 @@ Pre-revolutionary Russian translations from [azbyka.ru/otechnik](https://azbyka.
 listed in `sources_ru.py`. azbyka.ru is not reachable from every build
 machine, so the **SquirrelGo Orthodox Bible Russian sources** workflow runs
 `fetch_azbyka.py` (one request a second) and force-pushes the gzipped pages to
-the data-only branch `orthodox-bible-sources-ru`, which `fetch_sources.sh`
-clones. `build_commentary_ru.py`, called from `build_commentary.py`, turns
+the `orthodox-bible-sources-ru` release of this repo as
+`orthodox-bible-sources-ru.tar.gz`, which `fetch_sources.sh` downloads. `build_commentary_ru.py`, called from `build_commentary.py`, turns
 each verse heading (`<p class="h5">` with a verse link) and the paragraphs
 after it into notes, numbered in the Synodal scheme (`rso`), so Psalm 50 there
 is Psalm 51 in the KJV.
