@@ -132,7 +132,7 @@ window.SGO_CATALOG = {
       "license": "Public Domain",
       "source": "https://github.com/scrollmapper/bible_databases (formats/json/Peshitta.json, from the CrossWire SWORD module)",
       "testaments": "NT",
-      "url": "https://raw.githubusercontent.com/squirelworks/LanguageStudentDesk/orthodox-bible-texts/bibles/syc-peshitta.js",
+      "url": "bibles/syc-peshitta.js",
       "size": 1072923
     },
     {
@@ -144,7 +144,7 @@ window.SGO_CATALOG = {
       "license": "CC BY-SA (CrossWire CopSahBible2 module; share alike)",
       "source": "https://github.com/scrollmapper/bible_databases (formats/json/CopSahBible2.json, from the CrossWire SWORD module)",
       "testaments": "OT,NT,DC",
-      "url": "https://raw.githubusercontent.com/squirelworks/LanguageStudentDesk/orthodox-bible-texts/bibles/cop-sahidic.js",
+      "url": "bibles/cop-sahidic.js",
       "size": 6305230
     },
     {
@@ -156,7 +156,7 @@ window.SGO_CATALOG = {
       "license": "Public Domain",
       "source": "https://github.com/scrollmapper/bible_databases (formats/json/ArmEastern.json, from the CrossWire SWORD module)",
       "testaments": "OT,NT",
-      "url": "https://raw.githubusercontent.com/squirelworks/LanguageStudentDesk/orthodox-bible-texts/bibles/hye-eastern.js",
+      "url": "bibles/hye-eastern.js",
       "size": 1301497
     },
     {
@@ -168,7 +168,7 @@ window.SGO_CATALOG = {
       "license": "Public Domain",
       "source": "https://github.com/scrollmapper/bible_databases (formats/json/Wulfila.json, from the CrossWire SWORD module)",
       "testaments": "OT,NT",
-      "url": "https://raw.githubusercontent.com/squirelworks/LanguageStudentDesk/orthodox-bible-texts/bibles/got-wulfila.js",
+      "url": "bibles/got-wulfila.js",
       "size": 1456885
     },
     {
@@ -180,7 +180,7 @@ window.SGO_CATALOG = {
       "license": "Public Domain",
       "source": "https://github.com/scrollmapper/bible_databases (formats/json/WLC.json, from the CrossWire SWORD module)",
       "testaments": "OT",
-      "url": "https://raw.githubusercontent.com/squirelworks/LanguageStudentDesk/orthodox-bible-texts/bibles/heb-wlc.js",
+      "url": "bibles/heb-wlc.js",
       "size": 5443612
     },
     {
@@ -192,7 +192,7 @@ window.SGO_CATALOG = {
       "license": "Public Domain",
       "source": "https://github.com/scrollmapper/bible_databases (formats/json/RusMakarij.json, from the CrossWire SWORD module)",
       "testaments": "OT",
-      "url": "https://raw.githubusercontent.com/squirelworks/LanguageStudentDesk/orthodox-bible-texts/bibles/rus-makarij.js",
+      "url": "bibles/rus-makarij.js",
       "size": 1271980
     },
     {
@@ -204,7 +204,7 @@ window.SGO_CATALOG = {
       "license": "Public Domain",
       "source": "https://github.com/scrollmapper/bible_databases (formats/json/SrKDEkavski.json, from the CrossWire SWORD module)",
       "testaments": "OT,NT",
-      "url": "https://raw.githubusercontent.com/squirelworks/LanguageStudentDesk/orthodox-bible-texts/bibles/srp-danicic-karadzic-ekavian.js",
+      "url": "bibles/srp-danicic-karadzic-ekavian.js",
       "size": 5688748
     },
     {
@@ -216,7 +216,7 @@ window.SGO_CATALOG = {
       "license": "Public Domain",
       "source": "https://github.com/scrollmapper/bible_databases (formats/json/FinBiblia.json, from the CrossWire SWORD module)",
       "testaments": "OT,NT,DC",
-      "url": "https://raw.githubusercontent.com/squirelworks/LanguageStudentDesk/orthodox-bible-texts/bibles/fin-biblia-1776.js",
+      "url": "bibles/fin-biblia-1776.js",
       "size": 4937438
     },
     {
@@ -228,7 +228,7 @@ window.SGO_CATALOG = {
       "license": "Public Domain",
       "source": "https://github.com/scrollmapper/bible_databases (formats/json/FinPR.json, from the CrossWire SWORD module)",
       "testaments": "OT,NT,DC",
-      "url": "https://raw.githubusercontent.com/squirelworks/LanguageStudentDesk/orthodox-bible-texts/bibles/fin-pr-1938.js",
+      "url": "bibles/fin-pr-1938.js",
       "size": 4933178
     },
     {
@@ -240,7 +240,7 @@ window.SGO_CATALOG = {
       "license": "Public Domain",
       "source": "https://github.com/scrollmapper/bible_databases (formats/json/PolGdanska.json, from the CrossWire SWORD module)",
       "testaments": "OT,NT",
-      "url": "https://raw.githubusercontent.com/squirelworks/LanguageStudentDesk/orthodox-bible-texts/bibles/pol-gdanska.js",
+      "url": "bibles/pol-gdanska.js",
       "size": 4070426
     },
     {
@@ -252,7 +252,7 @@ window.SGO_CATALOG = {
       "license": "Public Domain",
       "source": "https://github.com/scrollmapper/bible_databases (formats/json/CzeBKR.json, from the CrossWire SWORD module)",
       "testaments": "OT,NT",
-      "url": "https://raw.githubusercontent.com/squirelworks/LanguageStudentDesk/orthodox-bible-texts/bibles/ces-kralicka.js",
+      "url": "bibles/ces-kralicka.js",
       "size": 3943227
     },
     {
@@ -264,7 +264,7 @@ window.SGO_CATALOG = {
       "license": "Public Domain",
       "source": "https://github.com/scrollmapper/bible_databases (formats/json/SloStritar.json, from the CrossWire SWORD module)",
       "testaments": "OT,NT",
-      "url": "https://raw.githubusercontent.com/squirelworks/LanguageStudentDesk/orthodox-bible-texts/bibles/slv-stritar.js",
+      "url": "bibles/slv-stritar.js",
       "size": 1045442
     },
     {
@@ -276,7 +276,7 @@ window.SGO_CATALOG = {
       "license": "Public Domain",
       "source": "https://github.com/scrollmapper/bible_databases (formats/json/HunKar.json, from the CrossWire SWORD module)",
       "testaments": "OT,NT",
-      "url": "https://raw.githubusercontent.com/squirelworks/LanguageStudentDesk/orthodox-bible-texts/bibles/hun-karoli.js",
+      "url": "bibles/hun-karoli.js",
       "size": 4248567
     },
     {
@@ -288,7 +288,7 @@ window.SGO_CATALOG = {
       "license": "Public Domain",
       "source": "https://github.com/scrollmapper/bible_databases (formats/json/LvGluck8.json, from the CrossWire SWORD module)",
       "testaments": "OT,NT",
-      "url": "https://raw.githubusercontent.com/squirelworks/LanguageStudentDesk/orthodox-bible-texts/bibles/lav-gluck.js",
+      "url": "bibles/lav-gluck.js",
       "size": 4030228
     },
     {
@@ -300,7 +300,7 @@ window.SGO_CATALOG = {
       "license": "Public Domain",
       "source": "https://github.com/scrollmapper/bible_databases (formats/json/DRC.json, from the CrossWire SWORD module)",
       "testaments": "OT,NT,DC",
-      "url": "https://raw.githubusercontent.com/squirelworks/LanguageStudentDesk/orthodox-bible-texts/bibles/eng-drc.js",
+      "url": "bibles/eng-drc.js",
       "size": 4721283
     },
     {
@@ -312,7 +312,7 @@ window.SGO_CATALOG = {
       "license": "Public Domain",
       "source": "https://github.com/scrollmapper/bible_databases (formats/json/CPDV.json, from the CrossWire SWORD module)",
       "testaments": "OT,NT,DC",
-      "url": "https://raw.githubusercontent.com/squirelworks/LanguageStudentDesk/orthodox-bible-texts/bibles/eng-cpdv.js",
+      "url": "bibles/eng-cpdv.js",
       "size": 5018482
     },
     {
@@ -324,7 +324,7 @@ window.SGO_CATALOG = {
       "license": "Public Domain",
       "source": "https://github.com/scrollmapper/bible_databases (formats/json/NHEB.json, from the CrossWire SWORD module)",
       "testaments": "OT,NT",
-      "url": "https://raw.githubusercontent.com/squirelworks/LanguageStudentDesk/orthodox-bible-texts/bibles/eng-nheb.js",
+      "url": "bibles/eng-nheb.js",
       "size": 4108036
     },
     {
@@ -336,7 +336,7 @@ window.SGO_CATALOG = {
       "license": "Public Domain",
       "source": "https://github.com/scrollmapper/bible_databases (formats/json/ASV.json, from the CrossWire SWORD module)",
       "testaments": "OT,NT",
-      "url": "https://raw.githubusercontent.com/squirelworks/LanguageStudentDesk/orthodox-bible-texts/bibles/eng-asv.js",
+      "url": "bibles/eng-asv.js",
       "size": 4217585
     },
     {
@@ -348,7 +348,7 @@ window.SGO_CATALOG = {
       "license": "Public Domain",
       "source": "https://github.com/scrollmapper/bible_databases (formats/json/YLT.json, from the CrossWire SWORD module)",
       "testaments": "OT,NT",
-      "url": "https://raw.githubusercontent.com/squirelworks/LanguageStudentDesk/orthodox-bible-texts/bibles/eng-ylt.js",
+      "url": "bibles/eng-ylt.js",
       "size": 4198615
     },
     {
@@ -360,7 +360,7 @@ window.SGO_CATALOG = {
       "license": "Public Domain",
       "source": "https://github.com/scrollmapper/bible_databases (formats/json/Geneva1599.json, from the CrossWire SWORD module)",
       "testaments": "OT,NT",
-      "url": "https://raw.githubusercontent.com/squirelworks/LanguageStudentDesk/orthodox-bible-texts/bibles/eng-geneva.js",
+      "url": "bibles/eng-geneva.js",
       "size": 4250983
     },
     {
@@ -372,7 +372,7 @@ window.SGO_CATALOG = {
       "license": "CC BY-SA 4.0 (CrossWire Wycliffe module; share alike)",
       "source": "https://github.com/scrollmapper/bible_databases (formats/json/Wycliffe.json, from the CrossWire SWORD module)",
       "testaments": "OT,NT,DC",
-      "url": "https://raw.githubusercontent.com/squirelworks/LanguageStudentDesk/orthodox-bible-texts/bibles/eng-wycliffe.js",
+      "url": "bibles/eng-wycliffe.js",
       "size": 4905165
     },
     {
@@ -384,7 +384,7 @@ window.SGO_CATALOG = {
       "license": "Public Domain",
       "source": "https://github.com/scrollmapper/bible_databases (formats/json/Tyndale.json, from the CrossWire SWORD module)",
       "testaments": "OT,NT",
-      "url": "https://raw.githubusercontent.com/squirelworks/LanguageStudentDesk/orthodox-bible-texts/bibles/eng-tyndale.js",
+      "url": "bibles/eng-tyndale.js",
       "size": 964894
     },
     {
@@ -396,7 +396,7 @@ window.SGO_CATALOG = {
       "license": "Public Domain",
       "source": "https://github.com/scrollmapper/bible_databases (formats/json/Darby.json, from the CrossWire SWORD module)",
       "testaments": "OT,NT",
-      "url": "https://raw.githubusercontent.com/squirelworks/LanguageStudentDesk/orthodox-bible-texts/bibles/eng-darby.js",
+      "url": "bibles/eng-darby.js",
       "size": 4170601
     },
     {
@@ -408,7 +408,7 @@ window.SGO_CATALOG = {
       "license": "Public Domain",
       "source": "https://github.com/scrollmapper/bible_databases (formats/json/Webster.json, from the CrossWire SWORD module)",
       "testaments": "OT,NT",
-      "url": "https://raw.githubusercontent.com/squirelworks/LanguageStudentDesk/orthodox-bible-texts/bibles/eng-webster.js",
+      "url": "bibles/eng-webster.js",
       "size": 4220864
     },
     {
@@ -420,7 +420,7 @@ window.SGO_CATALOG = {
       "license": "Public Domain",
       "source": "https://github.com/scrollmapper/bible_databases (formats/json/Rotherham.json, from the CrossWire SWORD module)",
       "testaments": "OT,NT",
-      "url": "https://raw.githubusercontent.com/squirelworks/LanguageStudentDesk/orthodox-bible-texts/bibles/eng-rotherham.js",
+      "url": "bibles/eng-rotherham.js",
       "size": 4462637
     },
     {
@@ -432,7 +432,7 @@ window.SGO_CATALOG = {
       "license": "Public Domain",
       "source": "https://github.com/scrollmapper/bible_databases (formats/json/JPS.json, from the CrossWire SWORD module)",
       "testaments": "OT",
-      "url": "https://raw.githubusercontent.com/squirelworks/LanguageStudentDesk/orthodox-bible-texts/bibles/eng-jps-1917.js",
+      "url": "bibles/eng-jps-1917.js",
       "size": 3247640
     },
     {
@@ -444,7 +444,7 @@ window.SGO_CATALOG = {
       "license": "Public Domain",
       "source": "https://github.com/scrollmapper/bible_databases (formats/json/Noyes.json, from the CrossWire SWORD module)",
       "testaments": "OT,NT",
-      "url": "https://raw.githubusercontent.com/squirelworks/LanguageStudentDesk/orthodox-bible-texts/bibles/eng-noyes.js",
+      "url": "bibles/eng-noyes.js",
       "size": 2258334
     },
     {
@@ -456,7 +456,7 @@ window.SGO_CATALOG = {
       "license": "Public Domain",
       "source": "https://github.com/scrollmapper/bible_databases (formats/json/Twenty.json, from the CrossWire SWORD module)",
       "testaments": "NT",
-      "url": "https://raw.githubusercontent.com/squirelworks/LanguageStudentDesk/orthodox-bible-texts/bibles/eng-twentieth-century-nt.js",
+      "url": "bibles/eng-twentieth-century-nt.js",
       "size": 1042496
     },
     {
@@ -468,7 +468,7 @@ window.SGO_CATALOG = {
       "license": "Public Domain",
       "source": "https://github.com/scrollmapper/bible_databases (formats/json/Anderson.json, from the CrossWire SWORD module)",
       "testaments": "NT",
-      "url": "https://raw.githubusercontent.com/squirelworks/LanguageStudentDesk/orthodox-bible-texts/bibles/eng-anderson-nt.js",
+      "url": "bibles/eng-anderson-nt.js",
       "size": 966560
     },
     {
@@ -480,7 +480,7 @@ window.SGO_CATALOG = {
       "license": "Public Domain",
       "source": "https://github.com/scrollmapper/bible_databases (formats/json/Haweis.json, from the CrossWire SWORD module)",
       "testaments": "NT",
-      "url": "https://raw.githubusercontent.com/squirelworks/LanguageStudentDesk/orthodox-bible-texts/bibles/eng-haweis-nt.js",
+      "url": "bibles/eng-haweis-nt.js",
       "size": 991311
     },
     {
@@ -492,7 +492,7 @@ window.SGO_CATALOG = {
       "license": "Public Domain",
       "source": "https://github.com/scrollmapper/bible_databases (formats/json/FreCrampon.json, from the CrossWire SWORD module)",
       "testaments": "OT,NT,DC",
-      "url": "https://raw.githubusercontent.com/squirelworks/LanguageStudentDesk/orthodox-bible-texts/bibles/fra-crampon.js",
+      "url": "bibles/fra-crampon.js",
       "size": 4947323
     },
     {
@@ -504,7 +504,7 @@ window.SGO_CATALOG = {
       "license": "Public Domain",
       "source": "https://github.com/scrollmapper/bible_databases (formats/json/FreSynodale1921.json, from the CrossWire SWORD module)",
       "testaments": "OT,NT",
-      "url": "https://raw.githubusercontent.com/squirelworks/LanguageStudentDesk/orthodox-bible-texts/bibles/fra-synodale-nt.js",
+      "url": "bibles/fra-synodale-nt.js",
       "size": 1313731
     },
     {
@@ -516,7 +516,7 @@ window.SGO_CATALOG = {
       "license": "Public Domain",
       "source": "https://github.com/scrollmapper/bible_databases (formats/json/FrePGR.json, from the CrossWire SWORD module)",
       "testaments": "OT,NT",
-      "url": "https://raw.githubusercontent.com/squirelworks/LanguageStudentDesk/orthodox-bible-texts/bibles/fra-perret-gentil.js",
+      "url": "bibles/fra-perret-gentil.js",
       "size": 4371319
     },
     {
@@ -528,7 +528,7 @@ window.SGO_CATALOG = {
       "license": "Public Domain",
       "source": "https://github.com/scrollmapper/bible_databases (formats/json/FreOltramare1874.json, from the CrossWire SWORD module)",
       "testaments": "NT",
-      "url": "https://raw.githubusercontent.com/squirelworks/LanguageStudentDesk/orthodox-bible-texts/bibles/fra-oltramare-nt.js",
+      "url": "bibles/fra-oltramare-nt.js",
       "size": 1060577
     },
     {
@@ -540,7 +540,7 @@ window.SGO_CATALOG = {
       "license": "Public Domain",
       "source": "https://github.com/scrollmapper/bible_databases (formats/json/FreStapfer1889.json, from the CrossWire SWORD module)",
       "testaments": "NT",
-      "url": "https://raw.githubusercontent.com/squirelworks/LanguageStudentDesk/orthodox-bible-texts/bibles/fra-stapfer-nt.js",
+      "url": "bibles/fra-stapfer-nt.js",
       "size": 1053978
     },
     {
@@ -552,7 +552,7 @@ window.SGO_CATALOG = {
       "license": "Public Domain",
       "source": "https://github.com/scrollmapper/bible_databases (formats/json/GerElb1871.json, from the CrossWire SWORD module)",
       "testaments": "OT,NT",
-      "url": "https://raw.githubusercontent.com/squirelworks/LanguageStudentDesk/orthodox-bible-texts/bibles/deu-elberfelder-1871.js",
+      "url": "bibles/deu-elberfelder-1871.js",
       "size": 4365382
     },
     {
@@ -564,7 +564,7 @@ window.SGO_CATALOG = {
       "license": "Public Domain",
       "source": "https://github.com/scrollmapper/bible_databases (formats/json/GerTextbibel.json, from the CrossWire SWORD module)",
       "testaments": "OT,NT",
-      "url": "https://raw.githubusercontent.com/squirelworks/LanguageStudentDesk/orthodox-bible-texts/bibles/deu-textbibel-1906.js",
+      "url": "bibles/deu-textbibel-1906.js",
       "size": 4387993
     },
     {
@@ -576,7 +576,7 @@ window.SGO_CATALOG = {
       "license": "Public Domain",
       "source": "https://github.com/scrollmapper/bible_databases (formats/json/SpaRV1865.json, from the CrossWire SWORD module)",
       "testaments": "OT,NT",
-      "url": "https://raw.githubusercontent.com/squirelworks/LanguageStudentDesk/orthodox-bible-texts/bibles/spa-rv1865.js",
+      "url": "bibles/spa-rv1865.js",
       "size": 3988854
     },
     {
@@ -588,7 +588,7 @@ window.SGO_CATALOG = {
       "license": "Public Domain",
       "source": "https://github.com/scrollmapper/bible_databases (formats/json/SweKarlXII1873.json, from the CrossWire SWORD module)",
       "testaments": "OT,NT",
-      "url": "https://raw.githubusercontent.com/squirelworks/LanguageStudentDesk/orthodox-bible-texts/bibles/swe-karl-xii-1873.js",
+      "url": "bibles/swe-karl-xii-1873.js",
       "size": 4014547
     },
     {
@@ -600,7 +600,7 @@ window.SGO_CATALOG = {
       "license": "Public Domain",
       "source": "https://github.com/scrollmapper/bible_databases (formats/json/ManxGaelic.json, from the CrossWire SWORD module)",
       "testaments": "OT,NT",
-      "url": "https://raw.githubusercontent.com/squirelworks/LanguageStudentDesk/orthodox-bible-texts/bibles/glv-manx.js",
+      "url": "bibles/glv-manx.js",
       "size": 423405
     },
     {
@@ -612,7 +612,7 @@ window.SGO_CATALOG = {
       "license": "Public Domain",
       "source": "https://github.com/scrollmapper/bible_databases (formats/json/GerMenge.json, from the CrossWire SWORD module)",
       "testaments": "OT,NT,DC",
-      "url": "https://raw.githubusercontent.com/squirelworks/LanguageStudentDesk/orthodox-bible-texts/bibles/deu-menge.js",
+      "url": "bibles/deu-menge.js",
       "size": 5454537
     },
     {
@@ -624,7 +624,7 @@ window.SGO_CATALOG = {
       "license": "Public Domain",
       "source": "https://github.com/scrollmapper/bible_databases (formats/json/GerBoLut.json, from the CrossWire SWORD module)",
       "testaments": "OT,NT",
-      "url": "https://raw.githubusercontent.com/squirelworks/LanguageStudentDesk/orthodox-bible-texts/bibles/deu-luther-1545.js",
+      "url": "bibles/deu-luther-1545.js",
       "size": 4122099
     },
     {
@@ -636,7 +636,7 @@ window.SGO_CATALOG = {
       "license": "Public Domain",
       "source": "https://github.com/scrollmapper/bible_databases (formats/json/GerElb1905.json, from the CrossWire SWORD module)",
       "testaments": "OT,NT",
-      "url": "https://raw.githubusercontent.com/squirelworks/LanguageStudentDesk/orthodox-bible-texts/bibles/deu-elberfelder-1905.js",
+      "url": "bibles/deu-elberfelder-1905.js",
       "size": 4398039
     },
     {
@@ -648,7 +648,7 @@ window.SGO_CATALOG = {
       "license": "Public Domain",
       "source": "https://github.com/scrollmapper/bible_databases (formats/json/GerAlbrecht.json, from the CrossWire SWORD module)",
       "testaments": "OT,NT",
-      "url": "https://raw.githubusercontent.com/squirelworks/LanguageStudentDesk/orthodox-bible-texts/bibles/deu-albrecht-nt.js",
+      "url": "bibles/deu-albrecht-nt.js",
       "size": 1336053
     },
     {
@@ -660,7 +660,7 @@ window.SGO_CATALOG = {
       "license": "Public Domain",
       "source": "https://github.com/scrollmapper/bible_databases (formats/json/SpaRV.json, from the CrossWire SWORD module)",
       "testaments": "OT,NT",
-      "url": "https://raw.githubusercontent.com/squirelworks/LanguageStudentDesk/orthodox-bible-texts/bibles/spa-rv1909.js",
+      "url": "bibles/spa-rv1909.js",
       "size": 4004693
     },
     {
@@ -672,7 +672,7 @@ window.SGO_CATALOG = {
       "license": "CC BY 3.0 BR (Bíblia Livre)",
       "source": "https://github.com/scrollmapper/bible_databases (formats/json/PorBLivre.json, from the CrossWire SWORD module)",
       "testaments": "OT,NT",
-      "url": "https://raw.githubusercontent.com/squirelworks/LanguageStudentDesk/orthodox-bible-texts/bibles/por-biblia-livre.js",
+      "url": "bibles/por-biblia-livre.js",
       "size": 3946831
     },
     {
@@ -684,7 +684,7 @@ window.SGO_CATALOG = {
       "license": "Public Domain",
       "source": "https://github.com/scrollmapper/bible_databases (formats/json/DutSVVA.json, from the CrossWire SWORD module)",
       "testaments": "OT,NT,DC",
-      "url": "https://raw.githubusercontent.com/squirelworks/LanguageStudentDesk/orthodox-bible-texts/bibles/nld-statenvertaling.js",
+      "url": "bibles/nld-statenvertaling.js",
       "size": 5262606
     },
     {
@@ -696,7 +696,7 @@ window.SGO_CATALOG = {
       "license": "Public Domain",
       "source": "https://github.com/scrollmapper/bible_databases (formats/json/DaOT1871NT1907.json, from the CrossWire SWORD module)",
       "testaments": "OT,NT",
-      "url": "https://raw.githubusercontent.com/squirelworks/LanguageStudentDesk/orthodox-bible-texts/bibles/dan-1871-1907.js",
+      "url": "bibles/dan-1871-1907.js",
       "size": 3959456
     },
     {
@@ -708,7 +708,7 @@ window.SGO_CATALOG = {
       "license": "Public Domain",
       "source": "https://github.com/scrollmapper/bible_databases (formats/json/Swe1917.json, from the CrossWire SWORD module)",
       "testaments": "OT,NT,DC",
-      "url": "https://raw.githubusercontent.com/squirelworks/LanguageStudentDesk/orthodox-bible-texts/bibles/swe-1917.js",
+      "url": "bibles/swe-1917.js",
       "size": 4980887
     },
     {
@@ -720,7 +720,7 @@ window.SGO_CATALOG = {
       "license": "Public Domain",
       "source": "https://github.com/scrollmapper/bible_databases (formats/json/Esperanto.json, from the CrossWire SWORD module)",
       "testaments": "OT,NT",
-      "url": "https://raw.githubusercontent.com/squirelworks/LanguageStudentDesk/orthodox-bible-texts/bibles/epo-londona.js",
+      "url": "bibles/epo-londona.js",
       "size": 3918854
     },
     {
@@ -732,7 +732,7 @@ window.SGO_CATALOG = {
       "license": "Public Domain",
       "source": "https://github.com/scrollmapper/bible_databases (formats/json/ChiUn.json, from the CrossWire SWORD module)",
       "testaments": "OT,NT",
-      "url": "https://raw.githubusercontent.com/squirelworks/LanguageStudentDesk/orthodox-bible-texts/bibles/zho-cuv.js",
+      "url": "bibles/zho-cuv.js",
       "size": 3562783
     },
     {
@@ -744,7 +744,7 @@ window.SGO_CATALOG = {
       "license": "Public Domain",
       "source": "https://github.com/scrollmapper/bible_databases (formats/json/ChiUnL.json, from the CrossWire SWORD module)",
       "testaments": "OT,NT",
-      "url": "https://raw.githubusercontent.com/squirelworks/LanguageStudentDesk/orthodox-bible-texts/bibles/lzh-cuv-wenli.js",
+      "url": "bibles/lzh-cuv-wenli.js",
       "size": 2462087
     },
     {
@@ -756,7 +756,7 @@ window.SGO_CATALOG = {
       "license": "Public Domain",
       "source": "https://github.com/scrollmapper/bible_databases (formats/json/JapBungo.json, from the CrossWire SWORD module)",
       "testaments": "OT,NT",
-      "url": "https://raw.githubusercontent.com/squirelworks/LanguageStudentDesk/orthodox-bible-texts/bibles/jpn-bungo.js",
+      "url": "bibles/jpn-bungo.js",
       "size": 4343301
     },
     {
@@ -768,7 +768,7 @@ window.SGO_CATALOG = {
       "license": "Public Domain",
       "source": "https://github.com/scrollmapper/bible_databases (formats/json/Viet.json, from the CrossWire SWORD module)",
       "testaments": "OT,NT",
-      "url": "https://raw.githubusercontent.com/squirelworks/LanguageStudentDesk/orthodox-bible-texts/bibles/vie-1934.js",
+      "url": "bibles/vie-1934.js",
       "size": 5172430
     },
     {
@@ -780,7 +780,7 @@ window.SGO_CATALOG = {
       "license": "Public Domain",
       "source": "https://github.com/scrollmapper/bible_databases (formats/json/TagAngBiblia.json, from the CrossWire SWORD module)",
       "testaments": "OT,NT",
-      "url": "https://raw.githubusercontent.com/squirelworks/LanguageStudentDesk/orthodox-bible-texts/bibles/tgl-ang-biblia.js",
+      "url": "bibles/tgl-ang-biblia.js",
       "size": 4928666
     },
     {
@@ -792,7 +792,7 @@ window.SGO_CATALOG = {
       "license": "Public Domain",
       "source": "https://github.com/scrollmapper/bible_databases (formats/json/BurJudson.json, from the CrossWire SWORD module)",
       "testaments": "OT,NT",
-      "url": "https://raw.githubusercontent.com/squirelworks/LanguageStudentDesk/orthodox-bible-texts/bibles/mya-judson.js",
+      "url": "bibles/mya-judson.js",
       "size": 11895669
     },
     {
@@ -804,7 +804,7 @@ window.SGO_CATALOG = {
       "license": "Public Domain",
       "source": "https://github.com/scrollmapper/bible_databases (formats/json/Mal1910.json, from the CrossWire SWORD module)",
       "testaments": "OT,NT",
-      "url": "https://raw.githubusercontent.com/squirelworks/LanguageStudentDesk/orthodox-bible-texts/bibles/mal-1910.js",
+      "url": "bibles/mal-1910.js",
       "size": 11006026
     },
     {
@@ -816,7 +816,7 @@ window.SGO_CATALOG = {
       "license": "Public Domain",
       "source": "https://github.com/scrollmapper/bible_databases (formats/json/Mg1865.json, from the CrossWire SWORD module)",
       "testaments": "OT,NT",
-      "url": "https://raw.githubusercontent.com/squirelworks/LanguageStudentDesk/orthodox-bible-texts/bibles/mlg-1865.js",
+      "url": "bibles/mlg-1865.js",
       "size": 4649139
     },
     {
@@ -828,7 +828,7 @@ window.SGO_CATALOG = {
       "license": "Public Domain",
       "source": "https://github.com/scrollmapper/bible_databases (formats/json/Che1860.json, from the CrossWire SWORD module)",
       "testaments": "NT",
-      "url": "https://raw.githubusercontent.com/squirelworks/LanguageStudentDesk/orthodox-bible-texts/bibles/chr-nt-1860.js",
+      "url": "bibles/chr-nt-1860.js",
       "size": 1649982
     },
     {
@@ -840,7 +840,7 @@ window.SGO_CATALOG = {
       "license": "Public Domain",
       "source": "https://ebible.org/details.php?id=ukr1871",
       "testaments": "OT,NT",
-      "url": "https://raw.githubusercontent.com/squirelworks/LanguageStudentDesk/orthodox-bible-texts/bibles/ukr-kulish.js",
+      "url": "bibles/ukr-kulish.js",
       "size": 6090608
     },
     {
@@ -852,7 +852,7 @@ window.SGO_CATALOG = {
       "license": "Public Domain",
       "source": "https://ebible.org/details.php?id=eng-lxx2012",
       "testaments": "OT,DC",
-      "url": "https://raw.githubusercontent.com/squirelworks/LanguageStudentDesk/orthodox-bible-texts/bibles/eng-lxx2012.js",
+      "url": "bibles/eng-lxx2012.js",
       "size": 3926206
     },
     {
@@ -864,7 +864,7 @@ window.SGO_CATALOG = {
       "license": "Public Domain",
       "source": "https://ebible.org/details.php?id=eng-web",
       "testaments": "OT,NT,DC",
-      "url": "https://raw.githubusercontent.com/squirelworks/LanguageStudentDesk/orthodox-bible-texts/bibles/eng-web.js",
+      "url": "bibles/eng-web.js",
       "size": 4913755
     },
     {
@@ -876,7 +876,7 @@ window.SGO_CATALOG = {
       "license": "Public Domain",
       "source": "https://ebible.org/details.php?id=eng-rv",
       "testaments": "OT,NT,DC",
-      "url": "https://raw.githubusercontent.com/squirelworks/LanguageStudentDesk/orthodox-bible-texts/bibles/eng-rv.js",
+      "url": "bibles/eng-rv.js",
       "size": 4994627
     },
     {
@@ -888,7 +888,7 @@ window.SGO_CATALOG = {
       "license": "Public Domain",
       "source": "https://ebible.org/details.php?id=ita1927",
       "testaments": "OT,NT",
-      "url": "https://raw.githubusercontent.com/squirelworks/LanguageStudentDesk/orthodox-bible-texts/bibles/ita-riveduta.js",
+      "url": "bibles/ita-riveduta.js",
       "size": 4251831
     },
     {
@@ -900,7 +900,7 @@ window.SGO_CATALOG = {
       "license": "Public Domain",
       "source": "https://ebible.org/details.php?id=ita1885",
       "testaments": "OT,NT",
-      "url": "https://raw.githubusercontent.com/squirelworks/LanguageStudentDesk/orthodox-bible-texts/bibles/ita-diodati.js",
+      "url": "bibles/ita-diodati.js",
       "size": 4359256
     },
     {
@@ -912,7 +912,7 @@ window.SGO_CATALOG = {
       "license": "Public Domain",
       "source": "https://ebible.org/details.php?id=fraLSG",
       "testaments": "OT,NT",
-      "url": "https://raw.githubusercontent.com/squirelworks/LanguageStudentDesk/orthodox-bible-texts/bibles/fra-segond.js",
+      "url": "bibles/fra-segond.js",
       "size": 4379863
     },
     {
@@ -924,7 +924,7 @@ window.SGO_CATALOG = {
       "license": "Public Domain",
       "source": "https://ebible.org/details.php?id=frasbl",
       "testaments": "OT,NT,DC",
-      "url": "https://raw.githubusercontent.com/squirelworks/LanguageStudentDesk/orthodox-bible-texts/bibles/fra-bible-libre.js",
+      "url": "bibles/fra-bible-libre.js",
       "size": 5289059
     },
     {
@@ -936,7 +936,7 @@ window.SGO_CATALOG = {
       "license": "Public Domain",
       "source": "https://ebible.org/details.php?id=spablm",
       "testaments": "OT,NT,DC",
-      "url": "https://raw.githubusercontent.com/squirelworks/LanguageStudentDesk/orthodox-bible-texts/bibles/spa-biblia-libre.js",
+      "url": "bibles/spa-biblia-libre.js",
       "size": 4902575
     },
     {
@@ -948,7 +948,7 @@ window.SGO_CATALOG = {
       "license": "Public Domain",
       "source": "https://ebible.org/details.php?id=cmn-cu89s",
       "testaments": "OT,NT",
-      "url": "https://raw.githubusercontent.com/squirelworks/LanguageStudentDesk/orthodox-bible-texts/bibles/cmn-cuv-simplified.js",
+      "url": "bibles/cmn-cuv-simplified.js",
       "size": 3345263
     },
     {
@@ -960,7 +960,7 @@ window.SGO_CATALOG = {
       "license": "Public Domain",
       "source": "https://ebible.org/details.php?id=pesOPV",
       "testaments": "OT,NT",
-      "url": "https://raw.githubusercontent.com/squirelworks/LanguageStudentDesk/orthodox-bible-texts/bibles/pes-opv.js",
+      "url": "bibles/pes-opv.js",
       "size": 5757146
     },
     {
@@ -972,7 +972,7 @@ window.SGO_CATALOG = {
       "license": "Public Domain",
       "source": "https://ebible.org/details.php?id=swh1850",
       "testaments": "NT",
-      "url": "https://raw.githubusercontent.com/squirelworks/LanguageStudentDesk/orthodox-bible-texts/bibles/swh-krapf-nt.js",
+      "url": "bibles/swh-krapf-nt.js",
       "size": 964007
     },
     {
@@ -984,7 +984,7 @@ window.SGO_CATALOG = {
       "license": "CC BY-SA 4.0 (Bridge Connectivity Solutions)",
       "source": "https://ebible.org/details.php?id=hin2017",
       "testaments": "OT,NT",
-      "url": "https://raw.githubusercontent.com/squirelworks/LanguageStudentDesk/orthodox-bible-texts/bibles/hin-irv.js",
+      "url": "bibles/hin-irv.js",
       "size": 9608525
     }
   ],
@@ -1025,7 +1025,7 @@ window.SGO_CATALOG = {
       ],
       "tradition": "east",
       "size": 387882,
-      "url": "https://raw.githubusercontent.com/squirelworks/LanguageStudentDesk/orthodox-bible-texts/commentary/andrew-caesarea-ru.js"
+      "url": "commentary/andrew-caesarea-ru.js"
     },
     {
       "id": "athanasius",
@@ -1137,7 +1137,7 @@ window.SGO_CATALOG = {
       ],
       "tradition": "east",
       "size": 410834,
-      "url": "https://raw.githubusercontent.com/squirelworks/LanguageStudentDesk/orthodox-bible-texts/commentary/basil-more.js"
+      "url": "commentary/basil-more.js"
     },
     {
       "id": "catena-grc-1co-phm",
@@ -1162,7 +1162,7 @@ window.SGO_CATALOG = {
       ],
       "tradition": "east",
       "size": 3017228,
-      "url": "https://raw.githubusercontent.com/squirelworks/LanguageStudentDesk/orthodox-bible-texts/commentary/catena-grc-1co-phm.js"
+      "url": "commentary/catena-grc-1co-phm.js"
     },
     {
       "id": "catena-grc-act-rom",
@@ -1177,7 +1177,7 @@ window.SGO_CATALOG = {
       ],
       "tradition": "east",
       "size": 2940707,
-      "url": "https://raw.githubusercontent.com/squirelworks/LanguageStudentDesk/orthodox-bible-texts/commentary/catena-grc-act-rom.js"
+      "url": "commentary/catena-grc-act-rom.js"
     },
     {
       "id": "catena-grc-heb-rev",
@@ -1199,7 +1199,7 @@ window.SGO_CATALOG = {
       ],
       "tradition": "east",
       "size": 3570152,
-      "url": "https://raw.githubusercontent.com/squirelworks/LanguageStudentDesk/orthodox-bible-texts/commentary/catena-grc-heb-rev.js"
+      "url": "commentary/catena-grc-heb-rev.js"
     },
     {
       "id": "catena-grc-mat-jhn",
@@ -1216,7 +1216,7 @@ window.SGO_CATALOG = {
       ],
       "tradition": "east",
       "size": 2908563,
-      "url": "https://raw.githubusercontent.com/squirelworks/LanguageStudentDesk/orthodox-bible-texts/commentary/catena-grc-mat-jhn.js"
+      "url": "commentary/catena-grc-mat-jhn.js"
     },
     {
       "id": "chrysostom-gen-act",
@@ -1294,7 +1294,7 @@ window.SGO_CATALOG = {
       ],
       "tradition": "east",
       "size": 206500,
-      "url": "https://raw.githubusercontent.com/squirelworks/LanguageStudentDesk/orthodox-bible-texts/commentary/chrysostom-more.js"
+      "url": "commentary/chrysostom-more.js"
     },
     {
       "id": "chrysostom-rom-1pe",
@@ -1336,7 +1336,7 @@ window.SGO_CATALOG = {
       ],
       "tradition": "east",
       "size": 3712047,
-      "url": "https://raw.githubusercontent.com/squirelworks/LanguageStudentDesk/orthodox-bible-texts/commentary/chrysostom-ru-1co-gal.js"
+      "url": "commentary/chrysostom-ru-1co-gal.js"
     },
     {
       "id": "chrysostom-ru-act-rom",
@@ -1351,7 +1351,7 @@ window.SGO_CATALOG = {
       ],
       "tradition": "east",
       "size": 3713327,
-      "url": "https://raw.githubusercontent.com/squirelworks/LanguageStudentDesk/orthodox-bible-texts/commentary/chrysostom-ru-act-rom.js"
+      "url": "commentary/chrysostom-ru-act-rom.js"
     },
     {
       "id": "chrysostom-ru-eph-phm",
@@ -1373,7 +1373,7 @@ window.SGO_CATALOG = {
       ],
       "tradition": "east",
       "size": 3806172,
-      "url": "https://raw.githubusercontent.com/squirelworks/LanguageStudentDesk/orthodox-bible-texts/commentary/chrysostom-ru-eph-phm.js"
+      "url": "commentary/chrysostom-ru-eph-phm.js"
     },
     {
       "id": "chrysostom-ru-heb-1jn",
@@ -1391,7 +1391,7 @@ window.SGO_CATALOG = {
       ],
       "tradition": "east",
       "size": 1242035,
-      "url": "https://raw.githubusercontent.com/squirelworks/LanguageStudentDesk/orthodox-bible-texts/commentary/chrysostom-ru-heb-1jn.js"
+      "url": "commentary/chrysostom-ru-heb-1jn.js"
     },
     {
       "id": "chrysostom-ru-jhn",
@@ -1405,7 +1405,7 @@ window.SGO_CATALOG = {
       ],
       "tradition": "east",
       "size": 2561794,
-      "url": "https://raw.githubusercontent.com/squirelworks/LanguageStudentDesk/orthodox-bible-texts/commentary/chrysostom-ru-jhn.js"
+      "url": "commentary/chrysostom-ru-jhn.js"
     },
     {
       "id": "chrysostom-ru-mat",
@@ -1419,7 +1419,7 @@ window.SGO_CATALOG = {
       ],
       "tradition": "east",
       "size": 3720489,
-      "url": "https://raw.githubusercontent.com/squirelworks/LanguageStudentDesk/orthodox-bible-texts/commentary/chrysostom-ru-mat.js"
+      "url": "commentary/chrysostom-ru-mat.js"
     },
     {
       "id": "chrysostom-ru-psa-dan",
@@ -1436,7 +1436,7 @@ window.SGO_CATALOG = {
       ],
       "tradition": "east",
       "size": 3331423,
-      "url": "https://raw.githubusercontent.com/squirelworks/LanguageStudentDesk/orthodox-bible-texts/commentary/chrysostom-ru-psa-dan.js"
+      "url": "commentary/chrysostom-ru-psa-dan.js"
     },
     {
       "id": "cyril-alexandria",
@@ -1482,7 +1482,7 @@ window.SGO_CATALOG = {
       ],
       "tradition": "east",
       "size": 3614574,
-      "url": "https://raw.githubusercontent.com/squirelworks/LanguageStudentDesk/orthodox-bible-texts/commentary/cyril-alexandria-grc.js"
+      "url": "commentary/cyril-alexandria-grc.js"
     },
     {
       "id": "cyril-alexandria-more-gen-mrk",
@@ -1534,7 +1534,7 @@ window.SGO_CATALOG = {
       ],
       "tradition": "east",
       "size": 2827955,
-      "url": "https://raw.githubusercontent.com/squirelworks/LanguageStudentDesk/orthodox-bible-texts/commentary/cyril-alexandria-more-gen-mrk.js"
+      "url": "commentary/cyril-alexandria-more-gen-mrk.js"
     },
     {
       "id": "cyril-alexandria-more-luk-1jn",
@@ -1565,7 +1565,7 @@ window.SGO_CATALOG = {
       ],
       "tradition": "east",
       "size": 1580245,
-      "url": "https://raw.githubusercontent.com/squirelworks/LanguageStudentDesk/orthodox-bible-texts/commentary/cyril-alexandria-more-luk-1jn.js"
+      "url": "commentary/cyril-alexandria-more-luk-1jn.js"
     },
     {
       "id": "cyril-jerusalem",
@@ -1691,7 +1691,7 @@ window.SGO_CATALOG = {
       ],
       "tradition": "east",
       "size": 2803589,
-      "url": "https://raw.githubusercontent.com/squirelworks/LanguageStudentDesk/orthodox-bible-texts/commentary/euthymius-ru-mat-heb.js"
+      "url": "commentary/euthymius-ru-mat-heb.js"
     },
     {
       "id": "euthymius-ru-psa",
@@ -1705,7 +1705,7 @@ window.SGO_CATALOG = {
       ],
       "tradition": "east",
       "size": 5302962,
-      "url": "https://raw.githubusercontent.com/squirelworks/LanguageStudentDesk/orthodox-bible-texts/commentary/euthymius-ru-psa.js"
+      "url": "commentary/euthymius-ru-psa.js"
     },
     {
       "id": "gregory-nyssa",
@@ -1921,7 +1921,7 @@ window.SGO_CATALOG = {
       ],
       "tradition": "east",
       "size": 2226881,
-      "url": "https://raw.githubusercontent.com/squirelworks/LanguageStudentDesk/orthodox-bible-texts/commentary/theodoret-ru-dan-heb.js"
+      "url": "commentary/theodoret-ru-dan-heb.js"
     },
     {
       "id": "theodoret-ru-psa-ezk",
@@ -1952,7 +1952,7 @@ window.SGO_CATALOG = {
       ],
       "tradition": "east",
       "size": 3953942,
-      "url": "https://raw.githubusercontent.com/squirelworks/LanguageStudentDesk/orthodox-bible-texts/commentary/theodoret-ru-psa-ezk.js"
+      "url": "commentary/theodoret-ru-psa-ezk.js"
     },
     {
       "id": "theonas",
@@ -2023,7 +2023,7 @@ window.SGO_CATALOG = {
       ],
       "tradition": "east",
       "size": 3835032,
-      "url": "https://raw.githubusercontent.com/squirelworks/LanguageStudentDesk/orthodox-bible-texts/commentary/theophylact-more.js"
+      "url": "commentary/theophylact-more.js"
     },
     {
       "id": "theophylact-ru-1co-jud",
@@ -2056,7 +2056,7 @@ window.SGO_CATALOG = {
       ],
       "tradition": "east",
       "size": 2924585,
-      "url": "https://raw.githubusercontent.com/squirelworks/LanguageStudentDesk/orthodox-bible-texts/commentary/theophylact-ru-1co-jud.js"
+      "url": "commentary/theophylact-ru-1co-jud.js"
     },
     {
       "id": "theophylact-ru-mat-rom",
@@ -2075,7 +2075,7 @@ window.SGO_CATALOG = {
       ],
       "tradition": "east",
       "size": 3951591,
-      "url": "https://raw.githubusercontent.com/squirelworks/LanguageStudentDesk/orthodox-bible-texts/commentary/theophylact-ru-mat-rom.js"
+      "url": "commentary/theophylact-ru-mat-rom.js"
     },
     {
       "id": "barnabas",
@@ -2703,7 +2703,7 @@ window.SGO_CATALOG = {
       ],
       "tradition": "west",
       "size": 2424780,
-      "url": "https://raw.githubusercontent.com/squirelworks/LanguageStudentDesk/orthodox-bible-texts/commentary/ambrose-lat.js"
+      "url": "commentary/ambrose-lat.js"
     },
     {
       "id": "ambrose-more-gen-psa",
@@ -2736,7 +2736,7 @@ window.SGO_CATALOG = {
       ],
       "tradition": "west",
       "size": 3939270,
-      "url": "https://raw.githubusercontent.com/squirelworks/LanguageStudentDesk/orthodox-bible-texts/commentary/ambrose-more-gen-psa.js"
+      "url": "commentary/ambrose-more-gen-psa.js"
     },
     {
       "id": "ambrose-more-job-rev",
@@ -2793,7 +2793,7 @@ window.SGO_CATALOG = {
       ],
       "tradition": "west",
       "size": 3017224,
-      "url": "https://raw.githubusercontent.com/squirelworks/LanguageStudentDesk/orthodox-bible-texts/commentary/ambrose-more-job-rev.js"
+      "url": "commentary/ambrose-more-job-rev.js"
     },
     {
       "id": "augustine-gen-mrk",
@@ -2909,7 +2909,7 @@ window.SGO_CATALOG = {
       ],
       "tradition": "west",
       "size": 1157810,
-      "url": "https://raw.githubusercontent.com/squirelworks/LanguageStudentDesk/orthodox-bible-texts/commentary/augustine-more-act-rev.js"
+      "url": "commentary/augustine-more-act-rev.js"
     },
     {
       "id": "augustine-more-gen-jhn",
@@ -2964,7 +2964,7 @@ window.SGO_CATALOG = {
       ],
       "tradition": "west",
       "size": 3948469,
-      "url": "https://raw.githubusercontent.com/squirelworks/LanguageStudentDesk/orthodox-bible-texts/commentary/augustine-more-gen-jhn.js"
+      "url": "commentary/augustine-more-gen-jhn.js"
     },
     {
       "id": "bede",
@@ -3023,7 +3023,7 @@ window.SGO_CATALOG = {
       ],
       "tradition": "west",
       "size": 3406457,
-      "url": "https://raw.githubusercontent.com/squirelworks/LanguageStudentDesk/orthodox-bible-texts/commentary/bede-more-gen-mrk.js"
+      "url": "commentary/bede-more-gen-mrk.js"
     },
     {
       "id": "bede-more-luk-rev",
@@ -3052,7 +3052,7 @@ window.SGO_CATALOG = {
       ],
       "tradition": "west",
       "size": 2202901,
-      "url": "https://raw.githubusercontent.com/squirelworks/LanguageStudentDesk/orthodox-bible-texts/commentary/bede-more-luk-rev.js"
+      "url": "commentary/bede-more-luk-rev.js"
     },
     {
       "id": "gregory-dialogist-exo-psa",
@@ -3150,7 +3150,7 @@ window.SGO_CATALOG = {
       ],
       "tradition": "west",
       "size": 3467501,
-      "url": "https://raw.githubusercontent.com/squirelworks/LanguageStudentDesk/orthodox-bible-texts/commentary/gregory-dialogist-more.js"
+      "url": "commentary/gregory-dialogist-more.js"
     },
     {
       "id": "gregory-dialogist-pro-rev",
@@ -3259,7 +3259,7 @@ window.SGO_CATALOG = {
       ],
       "tradition": "west",
       "size": 1320691,
-      "url": "https://raw.githubusercontent.com/squirelworks/LanguageStudentDesk/orthodox-bible-texts/commentary/hilary-lat.js"
+      "url": "commentary/hilary-lat.js"
     },
     {
       "id": "jerome",
@@ -3343,7 +3343,7 @@ window.SGO_CATALOG = {
       ],
       "tradition": "west",
       "size": 673964,
-      "url": "https://raw.githubusercontent.com/squirelworks/LanguageStudentDesk/orthodox-bible-texts/commentary/jerome-lat.js"
+      "url": "commentary/jerome-lat.js"
     },
     {
       "id": "jerome-more-ezk-2ti",
@@ -3374,7 +3374,7 @@ window.SGO_CATALOG = {
       ],
       "tradition": "west",
       "size": 3985021,
-      "url": "https://raw.githubusercontent.com/squirelworks/LanguageStudentDesk/orthodox-bible-texts/commentary/jerome-more-ezk-2ti.js"
+      "url": "commentary/jerome-more-ezk-2ti.js"
     },
     {
       "id": "jerome-more-gen-mal",
@@ -3422,7 +3422,7 @@ window.SGO_CATALOG = {
       ],
       "tradition": "west",
       "size": 3959865,
-      "url": "https://raw.githubusercontent.com/squirelworks/LanguageStudentDesk/orthodox-bible-texts/commentary/jerome-more-gen-mal.js"
+      "url": "commentary/jerome-more-gen-mal.js"
     },
     {
       "id": "jerome-more-isa-lam",
@@ -3438,7 +3438,7 @@ window.SGO_CATALOG = {
       ],
       "tradition": "west",
       "size": 2812188,
-      "url": "https://raw.githubusercontent.com/squirelworks/LanguageStudentDesk/orthodox-bible-texts/commentary/jerome-more-isa-lam.js"
+      "url": "commentary/jerome-more-isa-lam.js"
     },
     {
       "id": "jerome-more-tit-rev",
@@ -3461,7 +3461,7 @@ window.SGO_CATALOG = {
       ],
       "tradition": "west",
       "size": 276939,
-      "url": "https://raw.githubusercontent.com/squirelworks/LanguageStudentDesk/orthodox-bible-texts/commentary/jerome-more-tit-rev.js"
+      "url": "commentary/jerome-more-tit-rev.js"
     },
     {
       "id": "john-cassian",
@@ -3555,7 +3555,7 @@ window.SGO_CATALOG = {
       ],
       "tradition": "west",
       "size": 1498888,
-      "url": "https://raw.githubusercontent.com/squirelworks/LanguageStudentDesk/orthodox-bible-texts/commentary/john-cassian-more.js"
+      "url": "commentary/john-cassian-more.js"
     },
     {
       "id": "leo",

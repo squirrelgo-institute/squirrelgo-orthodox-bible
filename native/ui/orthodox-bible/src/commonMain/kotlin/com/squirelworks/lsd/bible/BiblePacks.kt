@@ -6,13 +6,28 @@ import kotlinx.serialization.json.jsonArray
 import kotlinx.serialization.json.jsonObject
 import kotlinx.serialization.json.jsonPrimitive
 
-internal const val PACKS_REPO = "squirelworks/LanguageStudentDesk"
+internal const val PACKS_REPO = "squirrelgo-institute/squirrelgo-orthodox-bible"
 internal const val PACKS_RELEASE_TAG = "orthodox-bible-packs"
 internal const val PACKS_CONTENT_FILE = "orthodox-bible-content.json"
 internal const val PACKS_RELEASE_API =
     "https://api.github.com/repos/$PACKS_REPO/releases/tags/$PACKS_RELEASE_TAG"
-internal const val PACKS_BRANCH_CONTENT =
-    "https://raw.githubusercontent.com/$PACKS_REPO/orthodox-bible-texts/$PACKS_CONTENT_FILE"
+internal const val PACKS_TEXTS_BASE =
+    "https://raw.githubusercontent.com/squirrelgo-institute/squirrelgo-orthodox-bible-texts/main/"
+internal const val PACKS_BRANCH_CONTENT = "$PACKS_TEXTS_BASE$PACKS_CONTENT_FILE"
+
+// A catalog "url" is only a relative marker (bibles/<id>.js or commentary/<id>.js);
+// the fallback address is that path in the squirrelgo-orthodox-bible-texts repo.
+// An older absolute raw branch url maps to the same path there; any other
+// absolute url is used as it is.
+internal fun packFallbackUrl(url: String): String {
+    if (url.isBlank()) return url
+    val absolute = url.startsWith("http://") || url.startsWith("https://")
+    if (absolute && "raw.githubusercontent.com/" !in url) return url
+    val parts = url.split('/')
+    if (parts.size >= 2 && (parts[parts.size - 2] == "bibles" || parts[parts.size - 2] == "commentary"))
+        return PACKS_TEXTS_BASE + parts[parts.size - 2] + "/" + parts.last()
+    return if (absolute) url else PACKS_TEXTS_BASE + url
+}
 
 internal class PackFailure(message: String) : Exception(message)
 
@@ -128,7 +143,7 @@ internal fun fetchPackRelease(fetch: (String) -> String, now: Long): PackRelease
 internal fun downloadPackText(kind: String, url: String, releaseUrl: String, fetch: (String) -> String): String {
     val marker = if (kind == "bible") "SGO_BIBLES.push(" else "SGO_COMMENTARY.push("
     var failure: Exception = PackFailure("No download address")
-    for (address in listOf(releaseUrl, url).filter { it.isNotBlank() }.distinct()) {
+    for (address in listOf(releaseUrl, packFallbackUrl(url)).filter { it.isNotBlank() }.distinct()) {
         try {
             val text = fetch(address)
             parsePackJson(text, marker)

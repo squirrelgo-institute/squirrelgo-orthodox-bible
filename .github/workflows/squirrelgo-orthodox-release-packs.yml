@@ -4,8 +4,8 @@ name: SquirrelGo Orthodox Bible release packs
 # dedicated GitHub release (tag orthodox-bible-packs), so the app's
 # "Check for new texts" and "Download" buttons can find them without
 # putting the packs on each SquirrelGo release. Takes the packs already
-# built by "SquirrelGo Orthodox Bible text packs" (the orthodox-bible-texts
-# branch) and uploads:
+# kept in the squirrelgo-institute/squirrelgo-orthodox-bible-texts repo
+# and uploads:
 #   orthodox-bible-content.json     the list of packs the app reads first
 #   orthodox-bible-<id>.js          one per Bible
 #   orthodox-commentary-<id>.js     one per commentary pack
@@ -37,8 +37,9 @@ jobs:
       GH_TOKEN: ${{ github.token }}
     steps:
       - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
         with:
-          ref: orthodox-bible-texts
+          repository: squirrelgo-institute/squirrelgo-orthodox-bible-texts
           path: packs
       - name: Name the packs as release assets
         run: |

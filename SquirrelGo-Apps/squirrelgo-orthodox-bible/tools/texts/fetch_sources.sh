@@ -50,8 +50,11 @@ clone HistoricalChristianFaith/Commentaries-Database commentaries
 
 # Russian patristic commentaries from azbyka.ru, published to a data branch
 # by the "SquirrelGo Orthodox Bible Russian sources" workflow (fetch_azbyka.py).
-[ -d "$CACHE/azbyka/.git" ] || git clone -q --depth 1 --branch orthodox-bible-sources-ru \
-  https://github.com/squirelworks/LanguageStudentDesk "$CACHE/azbyka"
+if [ ! -d "$CACHE/azbyka" ]; then
+  mkdir -p "$CACHE/azbyka"
+  get "https://github.com/squirrelgo-institute/squirrelgo-orthodox-bible/releases/download/orthodox-bible-sources-ru/orthodox-bible-sources-ru.tar.gz" "$CACHE/orthodox-bible-sources-ru.tar.gz"
+  tar -xzf "$CACHE/orthodox-bible-sources-ru.tar.gz" -C "$CACHE/azbyka" --strip-components=1
+fi
 
 # Greek originals of the catenae and of St Cyril on the Twelve Prophets, from
 # First1KGreek (CC BY-SA 4.0); only those two folders are checked out.

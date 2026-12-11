@@ -7,8 +7,8 @@ packs release"). Each entry is the pack's catalog entry plus:
 
 - "file": the release asset that holds the pack (orthodox-bible-<id>.js or
   orthodox-commentary-<id>.js), and
-- "url": the same file on the orthodox-bible-texts branch, for browsers that
-  can't read release assets.
+- "url": the pack's relative path (bibles/<id>.js or commentary/<id>.js); the
+  app uses it only as a fallback, from the squirrelgo-orthodox-bible-texts repo.
 
 Usage: python3 build_content_index.py OUT.json [--source-commit SHA]
 """

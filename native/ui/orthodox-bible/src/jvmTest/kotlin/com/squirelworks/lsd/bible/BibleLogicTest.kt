@@ -142,7 +142,8 @@ class BibleLogicTest {
     fun packsStayOnTheDedicatedRelease() {
         assertTrue(PACKS_RELEASE_API.endsWith("/releases/tags/orthodox-bible-packs"))
         assertTrue("orthodox-bible-packs" in PACKS_RELEASE_TAG)
-        assertTrue(PACKS_BRANCH_CONTENT.contains("/orthodox-bible-texts/"))
+        assertTrue(PACKS_BRANCH_CONTENT.startsWith(PACKS_TEXTS_BASE))
+        assertTrue(PACKS_TEXTS_BASE == "https://raw.githubusercontent.com/squirrelgo-institute/squirrelgo-orthodox-bible-texts/main/")
         val raw = """SGO_BIBLES.push({"id":"demo","name":"Demo","books":{}});"""
         assertTrue(parsePackJson(raw, "SGO_BIBLES.push(").contains("\"id\":\"demo\""))
         val catalog = BibleCatalog(
